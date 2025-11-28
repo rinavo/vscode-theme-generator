@@ -1,0 +1,5 @@
+{
+  "name": "ChromaCode - AI Theme Generator",
+  "description": "Generate beautiful, custom VS Code themes instantly using Gemini AI. Describe your vibe, preview in real-time, and export to your editor.",
+  "requestFramePermissions": []
+}
